@@ -1,7 +1,14 @@
 {
+  "name": "mobz-user-data-form",
+  "version": "1.0.0",
+  "description": "User data form with Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
   "dependencies": {
     "express": "^5.1.0",
-    "mongodb": "^6.19.0",
     "mongoose": "^8.18.0"
   }
 }
